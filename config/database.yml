@@ -86,6 +86,8 @@ test:
 #
 production:
   <<: *default
+  # Heroku (and most hosts) give the database as one address in DATABASE_URL; it wins over the lines below
+  url: <%= ENV["DATABASE_URL"] %>
   database: coach_production
   username: coach
   password: <%= ENV["COACH_DATABASE_PASSWORD"] %>

@@ -1,6 +1,8 @@
 
 source "https://rubygems.org"
 
+ruby file: ".ruby-version" # Heroku reads the Ruby version from here
+
 
 gem "ruby_llm"
 
